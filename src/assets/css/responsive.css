@@ -1,0 +1,523 @@
+@media (max-width: 640px) {
+
+    /* ================= Navbar ================= */
+    nav .navitems {
+        flex-direction: column;
+        position: fixed;
+        top: 65%;
+        right: 10%;
+        padding: 0px 30px 30px 30px;
+        background-color: cyan;
+        border-radius: 10px;
+        max-width: 0;
+        max-height: 0;
+        opacity: 0;
+        visibility: hidden;
+    }
+
+    nav .navitem {
+        color: #000;
+        padding: 4px 24px;
+        margin-top: 28px;
+        width: 150px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-direction: row-reverse;
+        background-color: #00000025;
+    }
+
+    nav .navitem.contactItem {
+        padding: 4px 14px;
+        margin-top: 28px;
+        position: relative;
+        color: #000;
+    }
+
+    nav .navitem .navIcon {
+        display: block;
+    }
+
+    nav .navitem .navIcon {
+        position: relative;
+        top: 0;
+        left: 10%;
+        transform: translate(0, 0);
+        color: #000;
+    }
+
+    @keyframes hideshow {
+        10% {
+            opacity: 0;
+            left: 50%;
+        }
+
+        95% {
+            opacity: 1;
+            left: 10%;
+        }
+    }
+
+    nav .navToggle {
+        display: block;
+        position: relative;
+        width: 40px;
+        height: 30px;
+    }
+
+    nav .navToggle span {
+        position: absolute;
+        font-size: 28px;
+        top: 0;
+        right: 20%;
+        color: cyan;
+    }
+
+    nav .navToggle .close {
+        visibility: hidden;
+        opacity: 0;
+    }
+
+    /* ===================== Home ================= */
+    .home {
+        padding: 0px 5px;
+        height: 100vh;
+        padding-top: 120px;
+        background: url("../images/home_bg_mobile.png");
+        background-size: contain;
+        background-position: bottom;
+        background-repeat: no-repeat;
+    }
+
+    .home::before {
+        background-color: rgba(0, 0, 0, 0.0);
+    }
+
+    .home .left {
+        width: 100%;
+        height: 70%;
+        padding: 20% 5%;
+    }
+
+    .home .left .masker h1 {
+        font-family: FoundersGrotesk;
+        font-size: 15vw;
+        font-weight: 300;
+        line-height: 13vw;
+    }
+
+    .home .masker .masker_inner .motion_div {
+        width: 28vw;
+        height: 9.5vw;
+        background-size: 115% 100%;
+    }
+
+    .home .right {
+        display: none;
+    }
+
+    /* ===================== About ================= */
+    .about .content {
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .about .content>* {
+        width: 100%;
+    }
+
+    .about .text p {
+        font-size: 3.6vw;
+        line-height: 4.2vw;
+        letter-spacing: 1px;
+        text-align: justify;
+    }
+
+    /* ===================== services ================= */
+    .services {
+        padding: 0 10px 50px 10px;
+    }
+
+    .services .services_tabs {
+        width: 96%;
+    }
+
+    .services .services_tabs .service_box {
+        width: 320px;
+        height: 320px;
+        padding: 5px;
+    }
+
+    /* ===================== Footer =================== */
+    .footer .lable {
+        width: 80%;
+        padding: 10px;
+        top: -40px;
+    }
+
+    .footer .lable h1 {
+        font-size: 5vw;
+    }
+
+    .footer .foot_content {
+        flex-direction: column;
+        justify-content: space-around;
+    }
+
+    .foot_content .contact_detail {
+        width: 100%;
+    }
+
+    .foot_content .contact_detail h4 {
+        font-size: 5vw;
+        font-weight: 100;
+        letter-spacing: 2px;
+        line-height: 5vw;
+    }
+
+    .foot_content .tag_lines {
+        width: 100%;
+    }
+
+    .foot_content .tag_lines h2 {
+        font-size: 4vw;
+        letter-spacing: 1px;
+    }
+
+    .foot_content .tag_lines h3 {
+        font-size: 16px;
+        letter-spacing: 1px;
+    }
+
+    .foot_content .tag_lines ul {
+        padding-left: 20px;
+    }
+
+    /* ===================== Team =================== */
+    .team {
+        height: 100vh;
+        margin: 40px 0px 80px 0px;
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: center;
+        justify-self: center;
+    }
+
+    .team .options {
+        padding-left: 0%;
+    }
+
+    .team .member_profile {
+        flex-direction: column;
+    }
+
+    .team .member_profile .sidebar {
+        width: 94%;
+        height: 25%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .team .member_profile .sidebar .profilepic {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .team .member_profile .sidebar .profilepic h3 {
+        font-family: NeueMontreal;
+        font-size: 3.4vw;
+        letter-spacing: 1.5px;
+        margin-top: 5px;
+    }
+
+    .team .member_profile .sidebar .profilepic h4 {
+        margin-top: 5px;
+        font-size: 3vw;
+        letter-spacing: 1px;
+    }
+
+    .team .member_profile .sidebar .tagline {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .team .member_profile .desc_section {
+        width: 90%;
+        height: 75%;
+        margin-top: 10px;
+        justify-content: space-between;
+    }
+
+    .team .desc_section .block {
+        width: 100%;
+        padding: 2% 3%;
+    }
+
+    .team .desc_section .block.bio {
+        height: 80%;
+    }
+
+    .team .desc_section .block p {
+        font-family: NeueMontreal;
+        font-size: 4vw;
+        letter-spacing: 1px;
+        line-height: 5vw;
+        padding-left: 5px;
+    }
+
+    .team .desc_section .block.social_icons {
+        height: 20%;
+    }
+
+    /* ===================== Insights =================== */
+    .insights {
+        width: 100%;
+        padding: 120px 10px;
+    }
+
+    .insights .intro {
+        height: 60vh;
+        padding: 0% 2%;
+        flex-direction: column-reverse;
+        background: linear-gradient(to bottom, #181818, #181818, #181818, #004D43 94%);
+    }
+
+    .insights .intro .left {
+        width: 100%;
+        padding: 20px 0px;
+    }
+
+    .insights .intro .left .heading {
+        font-size: 8vw;
+        line-height: 8vw;
+        text-align: center;
+    }
+
+    .insights .intro .right {
+        width: 100%;
+        height: 36vh;
+        margin-top: 30px;
+    }
+
+    .insights .intro .cube {
+        width: 160px;
+        height: 160px;
+    }
+
+    .insights .intro .cube-face--left {
+        transform: rotateY(-90deg) translateZ(80px);
+    }
+
+    .insights .intro .cube-face--front {
+        transform: rotateY(0deg) translateZ(80px);
+    }
+
+    .insights .intro .cube-face--back {
+        transform: rotateY(180deg) translateZ(80px);
+    }
+
+    .insights .intro .cube-face--right {
+        transform: rotateY(90deg) translateZ(80px);
+    }
+
+    .insights .intro .cube-face--top {
+        transform: rotateX(90deg) translateZ(80px);
+    }
+
+    .insights .intro .cube-face--bottom {
+        transform: rotateX(-90deg) translateZ(80px);
+    }
+
+    .insights .toolstack {
+        width: 98%;
+        height: 500px;
+        padding: 2%;
+        border: 2px solid #004D43;
+        flex-direction: column-reverse;
+        justify-content: space-around;
+        background-position: bottom;
+    }
+
+    .insights .toolstack .icons {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(70px, 1fr));
+        grid-gap: 18px 8px;
+        padding: 2px;
+    }
+
+    .insights .toolstack .heading {
+        width: 100%;
+        font-size: 8vw;
+        line-height: 4vw;
+    }
+
+    .insights .counters {
+        padding: 2%;
+        margin-top: 80px;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .insights .counters .descrption {
+        width: 98%;
+        flex-direction: column;
+    }
+
+    .insights .counters .descrption h3 {
+        font-size: 7vw;
+        rotate: 0deg;
+        height: auto;
+        position: relative;
+        right: 0;
+        padding: 10px;
+    }
+
+    .insights .counters .descrption p {
+        margin-top: 20px;
+    }
+
+    .insights .counters .boxes {
+        width: 100%;
+    }
+
+    .insights .partners {
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .insights .partners>h4 {
+        width: 80%;
+        text-align: center;
+        font-size: 8vw;
+    }
+
+    .insights .partners>h4 span {
+        font-size: 4vw;
+    }
+
+    .insights .partners .boxes {
+        width: 100%;
+        height: auto;
+        display: flex;
+        margin-top: 40px;
+    }
+
+}
+
+/* ===================== Tablet ======================= */
+
+@media only screen and (min-width: 641px) and (max-width: 940px) {
+
+    nav .navitems {
+        width: 75%;
+        gap: 1%;
+    }
+
+    /* ===================== Landing Page ======================= */
+    .home .left {
+        padding: 5%;
+    }
+
+    .about .content .text {
+        width: 60%;
+    }
+
+    .about .content .about_img {
+        width: 40%;
+    }
+
+    .about .text p {
+        font-size: 1.55vw;
+        line-height: 1.9vw;
+        letter-spacing: 2px;
+    }
+
+    .about .about_img img {
+        width: 90%;
+        height: 60%;
+    }
+
+    /* ===================== Footer Page ======================= */
+    .foot_content .contact_detail h4 {
+        font-size: 1.8vw;
+        letter-spacing: 3px;
+        line-height: 3vw;
+    }
+
+    .foot_content .contact_detail {
+        width: 35%;
+    }
+
+    .foot_content .tag_lines {
+        width: 60%;
+    }
+
+    .foot_content .tag_lines h2 {
+        font-family: FoundersGrotesk;
+        font-weight: 100;
+        font-size: 2.2vw;
+        letter-spacing: 2.5px;
+    }
+
+    .foot_content .tag_lines h3 {
+        font-size: 16px;
+        letter-spacing: 2px;
+    }
+
+    .foot_content .tag_lines ul {
+        padding-left: 20px;
+    }
+
+    /* ===================== Team Page ======================= */
+    .team .member_profile .sidebar {
+        width: 25%;
+    }
+
+    .team .member_profile .desc_section {
+        width: 65%;
+        height: 80%;
+    }
+
+    .team .desc_section .block {
+        width: 95%;
+    }
+
+    .team .desc_section .block p {
+        font-size: 1.6vw;
+    }
+
+
+    /* ===================== Contact Page ======================= */
+    .contact .contact-form {
+        padding: 20px;
+    }
+
+    .contact .input-field,
+    .contact .textarea-field {
+        font-size: 14px;
+    }
+
+    .contact .submit-btn {
+        font-size: 16px;
+    }
+
+    /* ===================== Insight Page ======================= */
+    .insights .toolstack .icons {
+        width: 64%;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+        grid-gap: 10px;
+        justify-items: center;
+        align-items: center;
+        padding: 10px;
+        z-index: 1;
+    }
+}
