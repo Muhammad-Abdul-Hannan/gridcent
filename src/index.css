@@ -854,9 +854,9 @@ nav .navToggle {
 }
 
 .ourwork .dphoto img {
-    width: 1298px;
-    height: 558px;
-    border-radius: 10px;
+    /* width: 1298px;
+    height: 760px; */
+    border-radius: 6px;
 }
 
 @media (max-width: 640px) {
