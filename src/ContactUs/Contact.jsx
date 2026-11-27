@@ -54,7 +54,7 @@ const Contact = () => {
           <textarea
             name="message"
             id="message"
-            placeholder="Enter your message"
+            placeholder="Enter your message and the email or phone number where we can reach you."
             className="textarea-field"
             required
           />

@@ -17,9 +17,9 @@ const Footer = () => {
           <div className="contact_detail">
             <div>
               <h4>
-                <a href="mailto:contact@gridcent.com">
+                <a href="mailto:hannanryk121@gmail.com">
                   <MdOutlineMarkEmailRead style={{ color: "cyan", marginRight: "6px" }} />{" "}
-                  contact@gridcent.com
+                  hannanryk121@gmail.com
                 </a>
               </h4>
               <h4>
